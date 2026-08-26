@@ -1,0 +1,19 @@
+{
+  "accuracy": 0.9995166747220879,
+  "precision": 0.9990305380513815,
+  "recall": 1.0,
+  "f1": 0.9995150339476236,
+  "macro_f1": 0.9995166691896115,
+  "secs": 127.6,
+  "train_secs": 127.6,
+  "infer_secs": 2.7,
+  "docs_per_sec": 1531.5,
+  "hardware": "NVIDIA A100-SXM4-40GB",
+  "model": "distilbert-base-uncased",
+  "params_M": 67.0,
+  "epochs": 3,
+  "lr": 2e-05,
+  "batch": 16,
+  "max_len": 512,
+  "seed": 42
+}

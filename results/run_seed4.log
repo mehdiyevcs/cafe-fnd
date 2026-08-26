@@ -1,0 +1,177 @@
+=== liar --seed 4 Tue Aug 25 01:22:08 +04 2026
+[liar] base TFIDF_LinearSVM: acc=0.6075 f1=0.5274 0.2s
+[liar] base NBSVM: acc=0.5844 f1=0.5104 0.2s
+[liar] base DeltaTFIDF: acc=0.5778 f1=0.5078 0.2s
+[liar] base TFIDF_LogReg: acc=0.6185 f1=0.5322 0.2s
+[liar] base TFIDF_ComplementNB: acc=0.6349 f1=0.5677 0.2s
+[liar] base TFIDF_PassiveAggressive: acc=0.5875 f1=0.5185 0.2s
+[liar] base TFIDF_RandomForest: acc=0.6357 f1=0.5095 0.6s
+[liar] base VotingEnsemble_Verma: acc=0.5930 f1=0.3518 9.7s
+[liar] vec sgd_char: 0.9s
+[liar] vec hgb_style: 0.4s
+[liar] vec svm_logodds: 0.2s
+[liar] vec cnb_word: 0.3s
+[liar] call done units=12 elapsed=13s
+[liar] view sgd_char: 0.3s
+[liar] view hgb_style: 8.3s
+[liar] view svm_logodds: 0.2s
+[liar] view cnb_word: 0.0s
+[liar] CAFE-FND: acc=0.6451 f1=0.5359
+[liar] FINAL best=TFIDF+RandomForest delta=+0.0094 p=3.29e-01
+ALL_DONE
+[liar] call done units=4 elapsed=9s
+=== kaggle --seed 4 Tue Aug 25 01:22:33 +04 2026
+[kaggle] base TFIDF_LinearSVM: acc=0.9780 f1=0.9780 8.3s
+[kaggle] base NBSVM: acc=0.9812 f1=0.9812 8.6s
+[kaggle] base DeltaTFIDF: acc=0.9773 f1=0.9773 8.6s
+[kaggle] base TFIDF_LogReg: acc=0.9732 f1=0.9731 8.4s
+[kaggle] base TFIDF_ComplementNB: acc=0.9174 f1=0.9134 8.4s
+[kaggle] base TFIDF_PassiveAggressive: acc=0.9773 f1=0.9773 8.5s
+[kaggle] base TFIDF_RandomForest: acc=0.9592 f1=0.9592 8.7s
+[kaggle] base VotingEnsemble_Verma: acc=0.9285 f1=0.9259 31.0s
+[kaggle] vec sgd_char: 14.2s
+[kaggle] vec hgb_style: 7.9s
+[kaggle] vec svm_logodds: 9.8s
+[kaggle] vec cnb_word: 10.2s
+[kaggle] call done units=12 elapsed=133s
+[kaggle] view sgd_char: 1.6s
+[kaggle] view hgb_style: 4.1s
+[kaggle] view svm_logodds: 2.4s
+[kaggle] view cnb_word: 0.2s
+[kaggle] CAFE-FND: acc=0.9867 f1=0.9867
+[kaggle] FINAL best=NBSVM delta=+0.0056 p=2.67e-03
+ALL_DONE
+[kaggle] call done units=4 elapsed=8s
+=== megafake --seed 4 Tue Aug 25 01:24:56 +04 2026
+[megafake] base TFIDF_LinearSVM: acc=0.9200 f1=0.9188 6.9s
+[megafake] base NBSVM: acc=0.9040 f1=0.9035 7.2s
+[megafake] base DeltaTFIDF: acc=0.8967 f1=0.8959 7.7s
+[megafake] base TFIDF_LogReg: acc=0.9167 f1=0.9149 7.4s
+[megafake] base TFIDF_ComplementNB: acc=0.8406 f1=0.8386 7.1s
+[megafake] base TFIDF_PassiveAggressive: acc=0.9167 f1=0.9158 7.5s
+[megafake] base TFIDF_RandomForest: acc=0.8800 f1=0.8788 8.6s
+[megafake] base VotingEnsemble_Verma: acc=0.8635 f1=0.8543 33.5s
+[megafake] vec sgd_char: 17.8s
+[megafake] vec hgb_style: 8.1s
+[megafake] vec svm_logodds: 9.4s
+[megafake] vec cnb_word: 10.2s
+[megafake] call done units=12 elapsed=132s
+[megafake] view sgd_char: 3.4s
+[megafake] view hgb_style: 3.7s
+[megafake] view svm_logodds: 3.1s
+[megafake] view cnb_word: 0.2s
+[megafake] CAFE-FND: acc=0.9283 f1=0.9279
+[megafake] FINAL best=TFIDF+LinearSVM delta=+0.0083 p=8.71e-03
+ALL_DONE
+[megafake] call done units=4 elapsed=11s
+=== isot --seed 4 Tue Aug 25 01:27:20 +04 2026
+[isot] base TFIDF_LinearSVM: acc=0.9969 f1=0.9966 11.5s
+[isot] base NBSVM: acc=0.9981 f1=0.9979 12.4s
+[isot] base DeltaTFIDF: acc=0.9963 f1=0.9960 11.9s
+[isot] base TFIDF_LogReg: acc=0.9941 f1=0.9936 11.6s
+[isot] base TFIDF_ComplementNB: acc=0.9609 f1=0.9574 11.5s
+[isot] base TFIDF_PassiveAggressive: acc=0.9968 f1=0.9965 12.4s
+[isot] base TFIDF_RandomForest: acc=0.9949 f1=0.9944 13.9s
+[isot] base VotingEnsemble_Verma: acc=0.9711 f1=0.9677 61.0s
+[isot] vec sgd_char: 14.5s
+[isot] vec hgb_style: 13.1s
+[isot] vec svm_logodds: 14.8s
+[isot] vec cnb_word: 16.4s
+[isot] call done units=12 elapsed=205s
+[isot] view sgd_char: 1.2s
+[isot] view hgb_style: 5.8s
+[isot] view svm_logodds: 3.7s
+[isot] view cnb_word: 0.4s
+[isot] CAFE-FND: acc=0.9990 f1=0.9989
+[isot] FINAL best=NBSVM delta=+0.0009 p=6.54e-02
+ALL_DONE
+[isot] call done units=4 elapsed=11s
+=== welfake_recon --seed 4 Tue Aug 25 01:30:58 +04 2026
+[welfake_recon] base TFIDF_LinearSVM: acc=0.9701 f1=0.9675 21.0s
+[welfake_recon] base NBSVM: acc=0.9658 f1=0.9628 24.3s
+[welfake_recon] base DeltaTFIDF: acc=0.9617 f1=0.9583 24.2s
+[welfake_recon] base TFIDF_LogReg: acc=0.9603 f1=0.9569 20.5s
+[welfake_recon] base TFIDF_ComplementNB: acc=0.8684 f1=0.8615 20.2s
+[welfake_recon] base TFIDF_PassiveAggressive: acc=0.9687 f1=0.9660 20.5s
+[welfake_recon] base TFIDF_RandomForest: acc=0.9392 f1=0.9336 25.4s
+[welfake_recon] base VotingEnsemble_Verma: acc=0.9182 f1=0.9064 105.3s
+[welfake_recon] vec sgd_char: 23.2s
+[welfake_recon] vec hgb_style: 21.9s
+[welfake_recon] vec svm_logodds: 26.8s
+[welfake_recon] vec cnb_word: 29.2s
+[welfake_recon] call done units=12 elapsed=363s
+[welfake_recon] view sgd_char: 2.5s
+[welfake_recon] view hgb_style: 11.3s
+[welfake_recon] view svm_logodds: 7.2s
+[welfake_recon] view cnb_word: 0.6s
+[welfake_recon] CAFE-FND: acc=0.9819 f1=0.9804
+[welfake_recon] FINAL best=TFIDF+LinearSVM delta=+0.0118 p=1.52e-19
+ALL_DONE
+[welfake_recon] call done units=4 elapsed=22s
+=== welfake_recon_clean --seed 4 Tue Aug 25 01:37:25 +04 2026
+[welfake_recon_clean] base TFIDF_LinearSVM: acc=0.9560 f1=0.9522 21.6s
+[welfake_recon_clean] base NBSVM: acc=0.9459 f1=0.9412 25.3s
+[welfake_recon_clean] base DeltaTFIDF: acc=0.9382 f1=0.9328 25.7s
+[welfake_recon_clean] base TFIDF_LogReg: acc=0.9515 f1=0.9473 20.6s
+[welfake_recon_clean] base TFIDF_ComplementNB: acc=0.8571 f1=0.8499 19.9s
+[welfake_recon_clean] base TFIDF_PassiveAggressive: acc=0.9501 f1=0.9458 20.3s
+[welfake_recon_clean] base TFIDF_RandomForest: acc=0.8986 f1=0.8893 25.6s
+[welfake_recon_clean] base VotingEnsemble_Verma: acc=0.8896 f1=0.8726 103.1s
+[welfake_recon_clean] vec sgd_char: 23.0s
+[welfake_recon_clean] vec hgb_style: 21.8s
+[welfake_recon_clean] vec svm_logodds: 25.7s
+[welfake_recon_clean] vec cnb_word: 28.2s
+[welfake_recon_clean] call done units=12 elapsed=361s
+[welfake_recon_clean] view sgd_char: 2.7s
+[welfake_recon_clean] view hgb_style: 8.7s
+[welfake_recon_clean] view svm_logodds: 7.8s
+[welfake_recon_clean] view cnb_word: 0.6s
+[welfake_recon_clean] CAFE-FND: acc=0.9707 f1=0.9682
+[welfake_recon_clean] FINAL best=TFIDF+LinearSVM delta=+0.0147 p=1.09e-19
+ALL_DONE
+[welfake_recon_clean] call done units=4 elapsed=20s
+=== isot_clean --seed 4 Tue Aug 25 01:43:49 +04 2026
+[isot_clean] base TFIDF_LinearSVM: acc=0.9926 f1=0.9919 11.4s
+[isot_clean] base NBSVM: acc=0.9905 f1=0.9897 12.7s
+[isot_clean] base DeltaTFIDF: acc=0.9844 f1=0.9829 12.5s
+[isot_clean] base TFIDF_LogReg: acc=0.9898 f1=0.9888 11.6s
+[isot_clean] base TFIDF_ComplementNB: acc=0.9527 f1=0.9485 11.3s
+[isot_clean] base TFIDF_PassiveAggressive: acc=0.9925 f1=0.9918 11.4s
+[isot_clean] base TFIDF_RandomForest: acc=0.9703 f1=0.9672 13.4s
+[isot_clean] base VotingEnsemble_Verma: acc=0.9627 f1=0.9581 60.2s
+[isot_clean] vec sgd_char: 14.3s
+[isot_clean] vec hgb_style: 12.8s
+[isot_clean] vec svm_logodds: 14.7s
+[isot_clean] vec cnb_word: 16.1s
+[isot_clean] call done units=12 elapsed=203s
+[isot_clean] view sgd_char: 1.5s
+[isot_clean] view hgb_style: 5.7s
+[isot_clean] view svm_logodds: 3.9s
+[isot_clean] view cnb_word: 0.4s
+[isot_clean] CAFE-FND: acc=0.9957 f1=0.9953
+[isot_clean] FINAL best=TFIDF+LinearSVM delta=+0.0031 p=3.88e-04
+ALL_DONE
+[isot_clean] call done units=4 elapsed=12s
+=== kaggle_clean --seed 4 Tue Aug 25 01:47:25 +04 2026
+[kaggle_clean] base TFIDF_LinearSVM: acc=0.9664 f1=0.9663 7.7s
+[kaggle_clean] base NBSVM: acc=0.9669 f1=0.9669 8.0s
+[kaggle_clean] base DeltaTFIDF: acc=0.9572 f1=0.9574 8.3s
+[kaggle_clean] base TFIDF_LogReg: acc=0.9609 f1=0.9606 7.9s
+[kaggle_clean] base TFIDF_ComplementNB: acc=0.9103 f1=0.9060 7.5s
+[kaggle_clean] base TFIDF_PassiveAggressive: acc=0.9671 f1=0.9672 7.5s
+[kaggle_clean] base TFIDF_RandomForest: acc=0.9227 f1=0.9210 8.5s
+[kaggle_clean] base VotingEnsemble_Verma: acc=0.9142 f1=0.9095 30.9s
+[kaggle_clean] vec sgd_char: 14.1s
+[kaggle_clean] vec hgb_style: 7.7s
+[kaggle_clean] vec svm_logodds: 9.4s
+[kaggle_clean] vec cnb_word: 10.5s
+[kaggle_clean] call done units=12 elapsed=128s
+[kaggle_clean] view sgd_char: 1.7s
+[kaggle_clean] view hgb_style: 3.3s
+[kaggle_clean] view svm_logodds: 2.5s
+[kaggle_clean] view cnb_word: 0.2s
+[kaggle_clean] CAFE-FND: acc=0.9804 f1=0.9804
+[kaggle_clean] FINAL best=TFIDF+PassiveAggressive delta=+0.0133 p=2.86e-07
+ALL_DONE
+[kaggle_clean] call done units=4 elapsed=8s
+=== DONE Tue Aug 25 01:49:43 +04 2026

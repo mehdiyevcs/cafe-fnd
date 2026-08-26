@@ -1,0 +1,15 @@
+{
+  "accuracy": 0.9971000483325277,
+  "precision": 0.9990258158792011,
+  "recall": 0.995147986414362,
+  "f1": 0.9970831307729704,
+  "macro_f1": 0.9970999507781239,
+  "secs": 11.0,
+  "train_secs": 11.0,
+  "infer_secs": 0.1,
+  "docs_per_sec": 37130.0,
+  "hardware": "cuda",
+  "model": "BiLSTM-attention (trainable emb)",
+  "params_M": 12.3,
+  "seed": 42
+}

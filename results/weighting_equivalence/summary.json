@@ -1,0 +1,72 @@
+{
+  "welfake_recon": {
+    "acc": {
+      "signed": 0.9760095961615354,
+      "abs": 0.9760095961615354,
+      "deltaidf": 0.9760095961615354,
+      "nb_ratio": 0.9763294682127149
+    },
+    "agreement_with_signed": {
+      "signed": 1.0,
+      "abs": 1.0,
+      "deltaidf": 1.0,
+      "nb_ratio": 0.9985605757696921
+    }
+  },
+  "megafake": {
+    "acc": {
+      "signed": 0.9145833333333333,
+      "abs": 0.9145833333333333,
+      "deltaidf": 0.9145833333333333,
+      "nb_ratio": 0.913125
+    },
+    "agreement_with_signed": {
+      "signed": 1.0,
+      "abs": 1.0,
+      "deltaidf": 1.0,
+      "nb_ratio": 0.994375
+    }
+  },
+  "isot": {
+    "acc": {
+      "signed": 0.9975706431402634,
+      "abs": 0.9975706431402634,
+      "deltaidf": 0.9975706431402634,
+      "nb_ratio": 0.9975706431402634
+    },
+    "agreement_with_signed": {
+      "signed": 1.0,
+      "abs": 1.0,
+      "deltaidf": 1.0,
+      "nb_ratio": 1.0
+    }
+  },
+  "kaggle": {
+    "acc": {
+      "signed": 0.9801836636056066,
+      "abs": 0.9801836636056066,
+      "deltaidf": 0.9801836636056066,
+      "nb_ratio": 0.9811503141614306
+    },
+    "agreement_with_signed": {
+      "signed": 1.0,
+      "abs": 1.0,
+      "deltaidf": 1.0,
+      "nb_ratio": 0.9937167713871435
+    }
+  },
+  "liar": {
+    "acc": {
+      "signed": 0.5949862906384645,
+      "abs": 0.5949862906384645,
+      "deltaidf": 0.5949862906384645,
+      "nb_ratio": 0.5910693301997649
+    },
+    "agreement_with_signed": {
+      "signed": 1.0,
+      "abs": 1.0,
+      "deltaidf": 1.0,
+      "nb_ratio": 0.9882491186839013
+    }
+  }
+}

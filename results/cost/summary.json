@@ -1,0 +1,52 @@
+{
+  "welfake_recon": {
+    "cafe_train_s": 141.9,
+    "roberta_train_s": 702.9,
+    "distilbert_train_s": 384.1,
+    "cafe_infer_docs_per_s": 611.1114713147014,
+    "roberta_infer_docs_per_s": 912.6,
+    "cafe_train_Wh": 0.59125,
+    "roberta_train_Wh": 78.1,
+    "energy_ratio": 132.09302325581393
+  },
+  "megafake": {
+    "cafe_train_s": 57.3,
+    "roberta_train_s": 267.0,
+    "distilbert_train_s": 145.5,
+    "cafe_infer_docs_per_s": 629.2701640289696,
+    "roberta_infer_docs_per_s": 915.1,
+    "cafe_train_Wh": 0.23875,
+    "roberta_train_Wh": 29.666666666666668,
+    "energy_ratio": 124.2582897033159
+  },
+  "isot": {
+    "cafe_train_s": 108.5,
+    "roberta_train_s": 437.7,
+    "distilbert_train_s": 238.6,
+    "cafe_infer_docs_per_s": 637.1542627186726,
+    "roberta_infer_docs_per_s": 919.2,
+    "cafe_train_Wh": 0.45208333333333334,
+    "roberta_train_Wh": 48.63333333333333,
+    "energy_ratio": 107.57603686635944
+  },
+  "kaggle": {
+    "cafe_train_s": 53.0,
+    "roberta_train_s": 232.8,
+    "distilbert_train_s": 127.6,
+    "cafe_infer_docs_per_s": 562.7096005064824,
+    "roberta_infer_docs_per_s": 917.5,
+    "cafe_train_Wh": 0.22083333333333333,
+    "roberta_train_Wh": 25.866666666666667,
+    "energy_ratio": 117.13207547169812
+  },
+  "liar": {
+    "cafe_train_s": 8.0,
+    "roberta_train_s": 139.9,
+    "distilbert_train_s": 76.3,
+    "cafe_infer_docs_per_s": 8885.813705914443,
+    "roberta_infer_docs_per_s": 925.1,
+    "cafe_train_Wh": 0.03333333333333333,
+    "roberta_train_Wh": 15.544444444444444,
+    "energy_ratio": 466.3333333333333
+  }
+}

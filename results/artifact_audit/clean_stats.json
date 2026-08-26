@@ -1,0 +1,62 @@
+{
+  "welfake_recon": {
+    "n": 62524,
+    "docs_changed_pct": 91.9326978440279,
+    "mean_chars_removed": 53.092428507453135,
+    "empty_after": 5,
+    "docs_hit_pct": {
+      "reuters_dateline": 31.231207216428892,
+      "reuters_paren": 2.4502591005054057,
+      "caps_dateline": 13.863476425052779,
+      "url": 12.93263386859446,
+      "twitter_pic": 0.0,
+      "handle": 13.537201714541617,
+      "email": 0.03678587422429787,
+      "image_credit": 15.296526133964557,
+      "video_tag": 12.012987012987013,
+      "boilerplate": 5.700211118930331,
+      "outlet_names": 40.92028660994178,
+      "whitespace": 90.73795662465614
+    }
+  },
+  "isot": {
+    "n": 39103,
+    "docs_changed_pct": 99.2327954376902,
+    "mean_chars_removed": 52.01938470194103,
+    "empty_after": 5,
+    "docs_hit_pct": {
+      "reuters_dateline": 49.92711556658057,
+      "reuters_paren": 3.866710994041378,
+      "caps_dateline": 2.4294811139810246,
+      "url": 13.794338030330154,
+      "twitter_pic": 0.0,
+      "handle": 12.725366340178503,
+      "email": 0.020458788328261257,
+      "image_credit": 22.936859064521904,
+      "video_tag": 18.077896836559855,
+      "boilerplate": 4.375623353706876,
+      "outlet_names": 31.657417589443266,
+      "whitespace": 98.81850497404291
+    }
+  },
+  "kaggle": {
+    "n": 20690,
+    "docs_changed_pct": 81.07781536974383,
+    "mean_chars_removed": 58.089318511358144,
+    "empty_after": 0,
+    "docs_hit_pct": {
+      "reuters_dateline": 0.014499758337361043,
+      "reuters_paren": 0.07733204446592556,
+      "caps_dateline": 34.11309811503141,
+      "url": 11.54180763653939,
+      "twitter_pic": 0.0,
+      "handle": 16.00773320444659,
+      "email": 0.06766553890768487,
+      "image_credit": 2.7211213146447557,
+      "video_tag": 2.000966650555824,
+      "boilerplate": 8.023199613339777,
+      "outlet_names": 57.20637989366844,
+      "whitespace": 78.86901884968584
+    }
+  }
+}

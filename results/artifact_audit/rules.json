@@ -1,0 +1,62 @@
+[
+  {
+    "name": "reuters_dateline",
+    "pattern": "(?:(?<=\\. )|(?<=\\n)|^)[A-Z][A-Za-z .,'/-]{0,50}?\\s?\\(reuters\\)\\s*[-\u2013\u2014]?\\s*",
+    "replacement": " "
+  },
+  {
+    "name": "reuters_paren",
+    "pattern": "\\(reuters\\)",
+    "replacement": " "
+  },
+  {
+    "name": "caps_dateline",
+    "pattern": "(?:(?<=\\. )|(?<=\\n)|^)[A-Z][A-Z .,'/]{2,40},?(?:\\s[A-Z][a-z]+ \\d{1,2})?\\s*[-\u2013\u2014]\\s+(?=[A-Z])",
+    "replacement": " "
+  },
+  {
+    "name": "url",
+    "pattern": "(?:https?://|www\\.)\\S+|\\b[\\w-]+\\.(?:com|org|net|co\\.uk|gov)(?:/\\S*)?",
+    "replacement": " "
+  },
+  {
+    "name": "twitter_pic",
+    "pattern": "pic\\.twitter\\.com/\\S+",
+    "replacement": " "
+  },
+  {
+    "name": "handle",
+    "pattern": "(?<![\\w@])@\\w{2,}",
+    "replacement": " "
+  },
+  {
+    "name": "email",
+    "pattern": "[\\w.+-]+@[\\w-]+\\.[\\w.]+",
+    "replacement": " "
+  },
+  {
+    "name": "image_credit",
+    "pattern": "\\b(?:featured image|getty images?|getty|screengrab|screenshot|screen ?capture|image(?:s)?(?: credit)?(?: via| by|:)|photo(?:s)? (?:via|by|credit|:)|flickr|wikimedia commons)\\b[^\\n.]{0,60}",
+    "replacement": " "
+  },
+  {
+    "name": "video_tag",
+    "pattern": "\\[(?:video|image|photo|watch)\\]|\\((?:video|image|photo)\\)|\\bwatch:\\s",
+    "replacement": " "
+  },
+  {
+    "name": "boilerplate",
+    "pattern": "\\b(?:read more(?: here| at)?|click here|share this(?: article)?|subscribe to our[^\\n.]{0,40}|follow us on[^\\n.]{0,40}|continue reading|advertisement)\\b",
+    "replacement": " "
+  },
+  {
+    "name": "outlet_names",
+    "pattern": "\\b(?:reuters|breitbart(?: news)?|infowars|21st ?century ?wire|the new york times|nytimes|washington post|fox news|cnn|associated press|\\bap\\b|bbc(?: news)?|huffington post|huffpost|daily caller|the guardian|politico|buzzfeed|the onion|thehill|the hill)\\b",
+    "replacement": " "
+  },
+  {
+    "name": "whitespace",
+    "pattern": "[ \\t]{2,}",
+    "replacement": " "
+  }
+]

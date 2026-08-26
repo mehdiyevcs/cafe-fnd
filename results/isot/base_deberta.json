@@ -1,0 +1,19 @@
+{
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "macro_f1": 1.0,
+  "secs": 1244.9,
+  "train_secs": 1244.9,
+  "infer_secs": 30.2,
+  "docs_per_sec": 258.6,
+  "hardware": "NVIDIA A100-SXM4-40GB",
+  "model": "microsoft/deberta-v3-base",
+  "params_M": 184.4,
+  "epochs": 3,
+  "lr": 2e-05,
+  "batch": 16,
+  "max_len": 512,
+  "seed": 42
+}

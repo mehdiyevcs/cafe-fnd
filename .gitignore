@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+data/
+results/*/vec_*
+results/*/vecd_*

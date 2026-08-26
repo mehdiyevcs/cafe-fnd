@@ -1,0 +1,27 @@
+{
+  "n_test": 2553,
+  "text_only_acc": 0.627888758323541,
+  "views": {
+    "meta_credit": {
+      "standalone": 0.7994516255385821,
+      "fusion_acc": 0.81864473168821,
+      "macro_f1": 0.8129884270235148,
+      "delta_vs_text": 0.19075597336466898,
+      "mcnemar_p_vs_text": 3.87534208281023e-77
+    },
+    "meta_full": {
+      "standalone": 0.627105366235801,
+      "fusion_acc": 0.6588327457892675,
+      "macro_f1": 0.6452248305588125,
+      "delta_vs_text": 0.030943987465726575,
+      "mcnemar_p_vs_text": 0.0001379939260696994
+    },
+    "meta_speaker_clean": {
+      "standalone": 0.599294947121034,
+      "fusion_acc": 0.645515080297689,
+      "macro_f1": 0.6237525878088129,
+      "delta_vs_text": 0.01762632197414804,
+      "mcnemar_p_vs_text": 0.008552468514409464
+    }
+  }
+}

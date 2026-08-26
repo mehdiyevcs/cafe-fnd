@@ -1,0 +1,19 @@
+{
+  "accuracy": 0.6486486486486487,
+  "precision": 0.6165489404641776,
+  "recall": 0.5416666666666666,
+  "f1": 0.5766871165644172,
+  "macro_f1": 0.6381929054532832,
+  "secs": 139.9,
+  "train_secs": 139.9,
+  "infer_secs": 2.8,
+  "docs_per_sec": 925.1,
+  "hardware": "NVIDIA A100-SXM4-40GB",
+  "model": "roberta-base",
+  "params_M": 124.6,
+  "epochs": 3,
+  "lr": 2e-05,
+  "batch": 16,
+  "max_len": 512,
+  "seed": 42
+}

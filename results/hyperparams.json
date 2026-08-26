@@ -1,0 +1,317 @@
+{
+  "rows": [
+    {
+      "model": "TFIDF_LinearSVM",
+      "stage": "v",
+      "cls": "TfidfVectorizer",
+      "params": {
+        "max_features": "40000",
+        "min_df": "3",
+        "ngram_range": "(1, 2)",
+        "sublinear_tf": "True"
+      }
+    },
+    {
+      "model": "TFIDF_LinearSVM",
+      "stage": "c",
+      "cls": "LinearSVC",
+      "params": {}
+    },
+    {
+      "model": "NBSVM",
+      "stage": "v",
+      "cls": "CountVectorizer",
+      "params": {
+        "max_features": "60000",
+        "min_df": "3",
+        "ngram_range": "(1, 2)"
+      }
+    },
+    {
+      "model": "NBSVM",
+      "stage": "w",
+      "cls": "_NBSVMWeights",
+      "params": {}
+    },
+    {
+      "model": "NBSVM",
+      "stage": "c",
+      "cls": "LinearSVC",
+      "params": {}
+    },
+    {
+      "model": "DeltaTFIDF",
+      "stage": "v",
+      "cls": "CountVectorizer",
+      "params": {
+        "max_features": "60000",
+        "min_df": "3",
+        "ngram_range": "(1, 2)"
+      }
+    },
+    {
+      "model": "DeltaTFIDF",
+      "stage": "w",
+      "cls": "_DeltaIDFWeights",
+      "params": {}
+    },
+    {
+      "model": "DeltaTFIDF",
+      "stage": "c",
+      "cls": "LinearSVC",
+      "params": {}
+    },
+    {
+      "model": "TFIDF_LogReg",
+      "stage": "v",
+      "cls": "TfidfVectorizer",
+      "params": {
+        "max_features": "40000",
+        "min_df": "3",
+        "ngram_range": "(1, 2)",
+        "sublinear_tf": "True"
+      }
+    },
+    {
+      "model": "TFIDF_LogReg",
+      "stage": "c",
+      "cls": "LogisticRegression",
+      "params": {
+        "C": "4",
+        "max_iter": "1000"
+      }
+    },
+    {
+      "model": "TFIDF_ComplementNB",
+      "stage": "v",
+      "cls": "TfidfVectorizer",
+      "params": {
+        "max_features": "40000",
+        "min_df": "3",
+        "ngram_range": "(1, 2)",
+        "sublinear_tf": "True"
+      }
+    },
+    {
+      "model": "TFIDF_ComplementNB",
+      "stage": "c",
+      "cls": "ComplementNB",
+      "params": {}
+    },
+    {
+      "model": "TFIDF_PassiveAggressive",
+      "stage": "v",
+      "cls": "TfidfVectorizer",
+      "params": {
+        "max_features": "40000",
+        "min_df": "3",
+        "ngram_range": "(1, 2)",
+        "sublinear_tf": "True"
+      }
+    },
+    {
+      "model": "TFIDF_PassiveAggressive",
+      "stage": "c",
+      "cls": "PassiveAggressiveClassifier",
+      "params": {
+        "max_iter": "50",
+        "random_state": "0"
+      }
+    },
+    {
+      "model": "TFIDF_RandomForest",
+      "stage": "v",
+      "cls": "TfidfVectorizer",
+      "params": {
+        "max_features": "20000",
+        "min_df": "3",
+        "ngram_range": "(1, 2)",
+        "sublinear_tf": "True"
+      }
+    },
+    {
+      "model": "TFIDF_RandomForest",
+      "stage": "c",
+      "cls": "RandomForestClassifier",
+      "params": {
+        "n_estimators": "80",
+        "random_state": "0"
+      }
+    },
+    {
+      "model": "TFIDF_RandomForest",
+      "stage": "c/base",
+      "cls": "DecisionTreeClassifier",
+      "params": {}
+    },
+    {
+      "model": "VotingEnsemble_Verma",
+      "stage": "v",
+      "cls": "TfidfVectorizer",
+      "params": {
+        "max_features": "40000",
+        "min_df": "3",
+        "ngram_range": "(1, 2)",
+        "sublinear_tf": "True"
+      }
+    },
+    {
+      "model": "VotingEnsemble_Verma",
+      "stage": "s",
+      "cls": "TruncatedSVD",
+      "params": {
+        "n_components": "100",
+        "random_state": "0"
+      }
+    },
+    {
+      "model": "VotingEnsemble_Verma",
+      "stage": "n",
+      "cls": "Normalizer",
+      "params": {}
+    },
+    {
+      "model": "VotingEnsemble_Verma",
+      "stage": "shift",
+      "cls": "_Shift",
+      "params": {}
+    },
+    {
+      "model": "VotingEnsemble_Verma",
+      "stage": "c",
+      "cls": "VotingClassifier",
+      "params": {
+        "flatten_transform": "True",
+        "voting": "hard",
+        "weights": "None"
+      }
+    },
+    {
+      "model": "VotingEnsemble_Verma",
+      "stage": "c/svm",
+      "cls": "LinearSVC",
+      "params": {}
+    },
+    {
+      "model": "VotingEnsemble_Verma",
+      "stage": "c/dt",
+      "cls": "DecisionTreeClassifier",
+      "params": {
+        "max_depth": "30",
+        "random_state": "0"
+      }
+    },
+    {
+      "model": "VotingEnsemble_Verma",
+      "stage": "c/nb",
+      "cls": "MultinomialNB",
+      "params": {}
+    },
+    {
+      "model": "VotingEnsemble_Verma",
+      "stage": "c/bag",
+      "cls": "BaggingClassifier",
+      "params": {
+        "n_estimators": "15",
+        "random_state": "0"
+      }
+    },
+    {
+      "model": "VotingEnsemble_Verma",
+      "stage": "c/ada",
+      "cls": "AdaBoostClassifier",
+      "params": {
+        "n_estimators": "40",
+        "random_state": "0"
+      }
+    },
+    {
+      "model": "VotingEnsemble_Verma",
+      "stage": "c/knn",
+      "cls": "KNeighborsClassifier",
+      "params": {
+        "n_neighbors": "7"
+      }
+    },
+    {
+      "model": "CAFE view sgd_char",
+      "stage": "vectoriser",
+      "cls": "HashingVectorizer(analyzer=char_wb, ngram=(3,5) [(3,4) if n_train>30k], n_features=2^18 [2^17], first 1200 [800] chars, alternate_sign=False)",
+      "params": {}
+    },
+    {
+      "model": "CAFE view sgd_char",
+      "stage": "classifier",
+      "cls": "SGDClassifier",
+      "params": {
+        "alpha": "1e-05",
+        "loss": "log_loss",
+        "max_iter": "25",
+        "random_state": "0"
+      }
+    },
+    {
+      "model": "CAFE view hgb_style",
+      "stage": "vectoriser",
+      "cls": "StylometricFeatures(), 25 dense features",
+      "params": {}
+    },
+    {
+      "model": "CAFE view hgb_style",
+      "stage": "classifier",
+      "cls": "HistGradientBoostingClassifier",
+      "params": {
+        "max_iter": "300",
+        "random_state": "0"
+      }
+    },
+    {
+      "model": "CAFE view svm_logodds",
+      "stage": "vectoriser",
+      "cls": "CountVectorizer(ngram=(1,2), min_df=3, max_features=60000) -> sublinear tf x |log-odds| (alpha=1, training folds only) -> L2",
+      "params": {}
+    },
+    {
+      "model": "CAFE view svm_logodds",
+      "stage": "classifier",
+      "cls": "CalibratedClassifierCV",
+      "params": {
+        "cv": "3"
+      }
+    },
+    {
+      "model": "CAFE view svm_logodds",
+      "stage": "classifier/base",
+      "cls": "LinearSVC",
+      "params": {}
+    },
+    {
+      "model": "CAFE view cnb_word",
+      "stage": "vectoriser",
+      "cls": "TfidfVectorizer(ngram=(1,2), min_df=3, max_features=60000, sublinear_tf=True)",
+      "params": {}
+    },
+    {
+      "model": "CAFE view cnb_word",
+      "stage": "classifier",
+      "cls": "ComplementNB",
+      "params": {}
+    },
+    {
+      "model": "CAFE meta-learner",
+      "stage": "classifier",
+      "cls": "LogisticRegression",
+      "params": {
+        "max_iter": "1000",
+        "inputs": "4 out-of-fold probabilities (StratifiedKFold K=3, shuffle, seed 42)"
+      }
+    }
+  ],
+  "env": {
+    "python": "3.14.2",
+    "sklearn": "1.9.0",
+    "numpy": "2.5.0",
+    "scipy": "1.18.0",
+    "pandas": "3.0.3"
+  }
+}

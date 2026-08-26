@@ -1,0 +1,19 @@
+{
+  "accuracy": 0.9998721391126455,
+  "precision": 1.0,
+  "recall": 0.9997208263539922,
+  "f1": 0.9998603936897947,
+  "macro_f1": 0.9998712276268291,
+  "secs": 436.7,
+  "train_secs": 436.7,
+  "infer_secs": 9.3,
+  "docs_per_sec": 843.4,
+  "hardware": "NVIDIA A100-SXM4-40GB",
+  "model": "bert-base-uncased",
+  "params_M": 109.5,
+  "epochs": 3,
+  "lr": 2e-05,
+  "batch": 16,
+  "max_len": 512,
+  "seed": 42
+}

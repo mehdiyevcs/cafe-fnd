@@ -1,0 +1,98 @@
+{
+  "dataset": "welfake_recon_clean",
+  "seed": 3,
+  "cap": false,
+  "dispersion": false,
+  "n_total": 62524,
+  "n_train": 50019,
+  "n_test": 12505,
+  "fake_rate": 0.4584319621265434,
+  "models": {
+    "TFIDF+LinearSVM": {
+      "accuracy": 0.9541783286685326,
+      "precision": 0.948227936066713,
+      "recall": 0.9520320948892378,
+      "f1": 0.9501262076769084,
+      "macro_f1": 0.9538738426891309,
+      "secs": 21.6
+    },
+    "NBSVM": {
+      "accuracy": 0.9464214314274291,
+      "precision": 0.9423379346496593,
+      "recall": 0.9406942264085121,
+      "f1": 0.9415153631284916,
+      "macro_f1": 0.9460417305534741,
+      "secs": 25.4
+    },
+    "DeltaTFIDF": {
+      "accuracy": 0.9436225509796081,
+      "precision": 0.9408979305506839,
+      "recall": 0.9358102215245072,
+      "f1": 0.9383471797114123,
+      "macro_f1": 0.9432067390269769,
+      "secs": 25.3
+    },
+    "TFIDF+LogReg": {
+      "accuracy": 0.951139544182327,
+      "precision": 0.9455462769659012,
+      "recall": 0.9480202337345195,
+      "f1": 0.9467816392300322,
+      "macro_f1": 0.9508096975808673,
+      "secs": 21.9
+    },
+    "TFIDF+ComplementNB": {
+      "accuracy": 0.8632546981207517,
+      "precision": 0.8250121182743577,
+      "recall": 0.8906331763474621,
+      "f1": 0.8565676899849018,
+      "macro_f1": 0.8629568278775366,
+      "secs": 20.5
+    },
+    "TFIDF+PassiveAggressive": {
+      "accuracy": 0.9499400239904039,
+      "precision": 0.9450932543141014,
+      "recall": 0.9457526600383743,
+      "f1": 0.9454228421970358,
+      "macro_f1": 0.9495947298134366,
+      "secs": 21.3
+    },
+    "TFIDF+RandomForest": {
+      "accuracy": 0.9014794082367054,
+      "precision": 0.8954489544895449,
+      "recall": 0.8888888888888888,
+      "f1": 0.8921568627450981,
+      "macro_f1": 0.9007376393807929,
+      "secs": 26.7
+    },
+    "VotingEnsemble_Verma": {
+      "accuracy": 0.8964414234306277,
+      "precision": 0.9325536062378168,
+      "recall": 0.8344671201814059,
+      "f1": 0.8807879959495535,
+      "macro_f1": 0.8946245768961028,
+      "secs": 104.8
+    },
+    "CAFE-FND": {
+      "accuracy": 0.9709716113554578,
+      "precision": 0.96875,
+      "recall": 0.9679051107622536,
+      "f1": 0.9683273710845476,
+      "macro_f1": 0.9707678629723424
+    },
+    "CAFE-FND (with dispersion)": {
+      "accuracy": 0.9707317073170731,
+      "precision": 0.9674272774777913,
+      "recall": 0.9687772544915402,
+      "f1": 0.9681017953634303,
+      "macro_f1": 0.970531394135616
+    }
+  },
+  "best_baseline": "TFIDF+LinearSVM",
+  "delta_acc_vs_best": 0.01679328268692526,
+  "mcnemar": {
+    "vs": "TFIDF+LinearSVM",
+    "p_value": 3.118675560310493e-26,
+    "cafe_right_base_wrong": 309,
+    "base_right_cafe_wrong": 99
+  }
+}
